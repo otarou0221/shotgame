@@ -1,0 +1,10 @@
+bin/
+obj/
+.dotnet/
+.dotnet-win/
+.dotnet-home/
+.nuget/
+.vs/
+.vscode/
+*.user
+*.suo

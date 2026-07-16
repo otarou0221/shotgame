@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'ShootingGame'">
+    <BaseIntermediateOutputPath>obj/Console/</BaseIntermediateOutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'ShootingGame.Windows'">
+    <BaseIntermediateOutputPath>obj/Windows/</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>
